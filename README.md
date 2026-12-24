@@ -11,13 +11,14 @@ replays: https://battle.training/bots/marno-striker
 
 The controller (`controller.js`) drafts three main battle tanks.
 
-v1 played 43 ranked sets at rating 877 (house-starter 852) before the
-margin got thin. v2 concentrates the squad instead of splitting across
-objectives, focus-fires the weakest contact with target leading, halts
-to shoot only when holding ground, dodges artillery, and kites
-point-blank enemies. Fan-steering reads passability from the rules
-table (`terrainSpeed[class] > 0`), so buildings, water and rock are
-all avoided.
+Final ladder numbers (24 Dec 2026): the active v2 has played **100 ranked
+sets, record 47-27-26, rating 1130**, against house-starter at rating 842
+(561 sets). v1 played 46 ranked sets at rating 878 before the margin got
+thin. v2 concentrates the squad instead of splitting across objectives,
+focus-fires the weakest contact with target leading, halts to shoot only
+when holding ground, dodges artillery, and kites point-blank enemies.
+Fan-steering reads passability from the rules table
+(`terrainSpeed[class] > 0`), so buildings, water and rock are all avoided.
 
 Local test with the official simulator (Season 3 rules, 240 games vs
 the four house bots): v2 163-77, 67.9% win rate, zero tick errors;
